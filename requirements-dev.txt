@@ -15,7 +15,7 @@ certifi==2026.11.20
     #   httpx
 click==8.5.1
     # via uvicorn
-fastapi==0.165.0
+fastapi==0.165.1
     # via docker-devsecops-pipeline (pyproject.toml)
 h11==0.16.0
     # via
@@ -23,17 +23,17 @@ h11==0.16.0
     #   uvicorn
 httpcore==1.0.9
     # via httpx
-httpx==0.28.1
+httpx==0.29.0
     # via docker-devsecops-pipeline (pyproject.toml)
-idna==3.20
+idna==3.21
     # via
     #   anyio
     #   httpx
 iniconfig==2.3.1
     # via pytest
-opentelemetry-api==1.45.2
+opentelemetry-api==1.46.1
     # via fastapi
-packaging==26.3
+packaging==26.4
     # via pytest
 pluggy==1.7.0
     # via pytest
@@ -67,5 +67,5 @@ typing-inspection==0.4.5
     # via
     #   fastapi
     #   pydantic
-uvicorn==0.54.0
+uvicorn==0.55.0
     # via docker-devsecops-pipeline (pyproject.toml)
