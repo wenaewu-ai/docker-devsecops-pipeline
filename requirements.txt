@@ -10,23 +10,23 @@ anyio==4.16.0
     #   starlette
 click==8.5.1
     # via uvicorn
-fastapi==0.165.0
+fastapi==0.168.3
     # via docker-devsecops-pipeline (pyproject.toml)
 h11==0.16.0
     # via uvicorn
-idna==3.20
+idna==3.22
     # via anyio
-opentelemetry-api==1.45.2
+opentelemetry-api==1.46.2
     # via fastapi
-psycopg==3.3.9
+psycopg==3.3.10
     # via docker-devsecops-pipeline (pyproject.toml)
-psycopg-binary==3.3.9
+psycopg-binary==3.3.10
     # via psycopg
 pydantic==2.14.4
     # via fastapi
 pydantic-core==2.50.5
     # via pydantic
-starlette==1.10.0
+starlette==1.11.1
     # via fastapi
 typing-extensions==4.16.0
     # via
@@ -42,5 +42,5 @@ typing-inspection==0.4.5
     # via
     #   fastapi
     #   pydantic
-uvicorn==0.54.0
+uvicorn==0.58.0
     # via docker-devsecops-pipeline (pyproject.toml)
